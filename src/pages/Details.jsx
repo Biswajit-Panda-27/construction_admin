@@ -18,9 +18,9 @@ const Details = () => {
   return (
     <>
       <div className="flex justify-center items-center font-thin text-2xl gap-3">
-        <Link to="/dashboard">Dashboard</Link>
-        <span className="text-2xl font-bold text-pink-600">|</span>
         <Link to="/">Home</Link>
+        <span className="text-2xl font-bold text-pink-600">|</span>
+        <Link to="/dashboard">Dashboard</Link>
       </div>
       <div className="flex flex-col justify-center items-center mt-16 mb-10 px-4">
         <div className="mb-4">

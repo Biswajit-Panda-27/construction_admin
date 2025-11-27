@@ -1,7 +1,8 @@
 // src/components/Login.jsx
 import React, { useState } from "react";
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { FaHome } from "react-icons/fa";
 
 const Login = () => {
   const [email, setEmail] = useState("");
@@ -48,6 +49,12 @@ const Login = () => {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100">
       <div className="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
+        <div className="text-pink-700 flex items-center gap-1">
+          <span>
+            <FaHome />
+          </span>
+          <Link to="/">Home</Link>
+        </div>
         <h2 className="text-2xl font-bold mb-6 text-center text-pink-700">
           Login
         </h2>

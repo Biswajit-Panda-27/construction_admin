@@ -52,8 +52,9 @@ const FluidScreen = () => {
         <h1 className="text-5xl font-extrabold drop-shadow-xl">
           WelCome Admin
         </h1>
-        <div className="flex justify-center items-center">
-          <Link to="/dashboard">Dashboard</Link> |
+        <div className="flex justify-center items-center text-2xl">
+          <Link to="/dashboard">Dashboard</Link>
+          <span className="text-pink-700 font-bold">|</span>
           <Link to="/details">Details</Link>
         </div>
       </motion.div>
